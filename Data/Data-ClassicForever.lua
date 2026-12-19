@@ -799,11 +799,6 @@ db.AtlasMaps = {
 		{ WHIT..INDENT..L["Baelog's Chest"] },
 		{ WHIT..INDENT..L["Conspicuous Urn"] },
 		{ WHIT.." 2) "..getCreatureName("Remains of a Paladin", 6912), 10004 },
-		{ isAlliance and
-			INDENT..QUESTS_COLON..getQuestTitlebyID("Find the Gems", 2201)
-			or
-			INDENT..QUESTS_COLON..getQuestTitlebyID("Translating the Journal", 2318)
-		},
 		{ WHIT.." 3) "..getCreatureName("Revelosh", 6910), 10005 }, -- 547
 		{ WHIT.." 4) "..getCreatureName("Ironaya", 7228), 10006 },
 		{ WHIT.." 5) "..getCreatureName("Obsidian Sentinel", 7023), 10007 },
@@ -1152,7 +1147,7 @@ db.AtlasMaps = {
 	},
 	--[[
 	CL_TheRuinsofAhnQiraj = {
-		ZoneName = { BZ["Ahn'Qiraj"]..COLON..BZ["Ruins of Ahn'Qiraj"] },
+		ZoneName = { BZ["Ruins of Ahn'Qiraj"] },
 		Location = { BZ["Silithus"] },
 		DungeonID = 160,
 		Acronym = L["AQ20"],
@@ -1181,7 +1176,7 @@ db.AtlasMaps = {
 		{ GREN.." 1') "..L["Safe Room"], 10008 },
 	},
 	CL_TheTempleofAhnQiraj = {
-		ZoneName = { BZ["Ahn'Qiraj"]..COLON..BZ["Temple of Ahn'Qiraj"] },
+		ZoneName = { BZ["Temple of Ahn'Qiraj"] },
 		Location = { BZ["Silithus"] },
 		DungeonID = 161,
 		Acronym = L["AQ40"],
@@ -1599,13 +1594,13 @@ db.AtlasMaps_NPC_DB = {
 		{ "2", 10003, 296, 281 },
 		{ "3", 10184, 359, 141 },
 	},
-	CF_RagefireChasm = {
-		{ "A", 10001, 337, 26 },
-		{ "1", 10002, 362, 272 },
-		{ "2", 10003, 175, 299 },
-		{ "3", 10004, 130, 437 },
-		{ "4", 10005, 185, 463 },
-	},
+    CF_RagefireChasm = {
+        { "A", 10001, 337, 26 }, -- blue
+        { "1", 10003, 307, 196 }, -- white
+        { "2", 10004, 175, 299 }, -- white
+        { "3", 10005, 130, 437 }, -- white
+        { "4", 10006, 185, 463 }, -- white
+    },
 	CF_RazorfenDowns = {
 		{ "A", 10001, 24, 148 }, -- blue
 		{ "1", 10002, 265, 211 }, -- white

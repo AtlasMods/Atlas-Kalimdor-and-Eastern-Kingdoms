@@ -1016,7 +1016,7 @@ db.AtlasMaps = {
 		{ WHIT.." 3) "..getBossName("Onyxia") },
 	},
 	CL_TheRuinsofAhnQiraj = {
-		ZoneName = { BZ["Ahn'Qiraj"]..COLON..BZ["Ruins of Ahn'Qiraj"] },
+		ZoneName = { BZ["Ruins of Ahn'Qiraj"] },
 		Location = { BZ["Silithus"] },
 		DungeonID = 160,
 		Acronym = L["AQ20"],
@@ -1045,7 +1045,7 @@ db.AtlasMaps = {
 		{ GREN.." 1') "..L["Safe Room"], 10008 },
 	},
 	CL_TheTempleofAhnQiraj = {
-		ZoneName = { BZ["Ahn'Qiraj"]..COLON..BZ["Temple of Ahn'Qiraj"] },
+		ZoneName = { BZ["Temple of Ahn'Qiraj"] },
 		Location = { BZ["Silithus"] },
 		DungeonID = 161,
 		Acronym = L["AQ40"],

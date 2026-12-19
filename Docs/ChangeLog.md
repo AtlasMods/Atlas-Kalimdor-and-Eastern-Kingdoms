@@ -6,6 +6,15 @@
 
 # Change Log
 
+## v1.55.01 (Dec. 19, 2026)
+- Forever:
+  - Update Ragefire Chasm map: 
+    - Revised boss Oggleflint's location
+    - Added path to boss Oggleflint and Bazzalan
+- Remove redundant "Ahn'Qiraj" text (Issue #29)
+- Remove the quest marker for Uldaman (Issue #30)
+- Update Stratholme's entrance description
+
 ## v1.55.00 (Dec. 01, 2026)
 - TOC update to support WoW 12.1.7
 

@@ -1053,7 +1053,7 @@ db.AtlasMaps = {
 		{ "Razorfen Kraul", "ac=635" }
 	},
 	TheRuinsofAhnQiraj = {
-		ZoneName = { BZ["Ahn'Qiraj"]..COLON..BZ["Ruins of Ahn'Qiraj"] },
+		ZoneName = { BZ["Ruins of Ahn'Qiraj"] },
 		Location = { BZ["Ahn'Qiraj: The Fallen Kingdom"] },
 		DungeonID = 160,
 		Acronym = L["AQ10"],
@@ -1084,7 +1084,7 @@ db.AtlasMaps = {
 		{ "Ruins of Ahn'Qiraj", "ac=689" }
 	},
 	TheTempleofAhnQiraj = {
-		ZoneName = { BZ["Ahn'Qiraj"]..COLON..BZ["Temple of Ahn'Qiraj"] },
+		ZoneName = { BZ["Temple of Ahn'Qiraj"] },
 		Location = { BZ["Ahn'Qiraj: The Fallen Kingdom"] },
 		DungeonID = 161,
 		Acronym = L["AQ40"],

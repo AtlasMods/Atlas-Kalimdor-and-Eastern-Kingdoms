@@ -14,3 +14,8 @@ Choose a release compatible with your game client.
 
 The installed addon folder and package name remain `Atlas_ClassicWoW`
 for continuity with existing installations and integrations.
+
+## License
+
+Atlas Kalimdor and Eastern Kingdoms is released under the GNU General Public License (GPL), version 2 or
+(at your option) any later version. See the `LICENSE` file for the full license text.

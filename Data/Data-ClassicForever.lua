@@ -913,7 +913,7 @@ db.AtlasMaps = {
 		{ WHIT.." 4) "..getCreatureName("Katerina the Cleaner", 257016), 257016 },
 		{ WHIT.." 5) "..getCreatureName("Blazeroar", 255702), 255702 },
 	},
-	CL_BlackfathomDeepsEnt = {
+	CF_BlackfathomDeepsEnt = {
 		ZoneName = { BZ["Blackfathom Deeps"]..L_PAREN..ENTRANCE..R_PAREN },
 		Location = { BZ["Ashenvale"] },
 		DungeonID = 9,
@@ -922,11 +922,11 @@ db.AtlasMaps = {
 		Acronym = L["BFD"],
 		WorldMapID = 48,
 		Module = "Atlas_ClassicWoW",
-		NextMap = "CL_BlackfathomDeepsA",
+		NextMap = "CF_BlackfathomDeepsA",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B) "..BZ["Blackfathom Deeps"], 10002 },
 	},
-	CL_BlackfathomDeepsA = {
+	CF_BlackfathomDeepsA = {
 		ZoneName = { BZ["Blackfathom Deeps"]..ALC["MapA"] },
 		Location = { BZ["Ashenvale"] },
 		DungeonID = 9,
@@ -935,17 +935,19 @@ db.AtlasMaps = {
 		Acronym = L["BFD"],
 		WorldMapID = 48,
 		Module = "Atlas_ClassicWoW",
-		PrevMap = "CL_BlackfathomDeepsEnt",
-		NextMap = "CL_BlackfathomDeepsB",
-		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getCreatureName("Ghamoo-ra", 4887), 10002 }, -- 2761
-		{ WHIT.." 2) "..L["Lorgalis Manuscript"], 10003 },
-		{ WHIT.." 3) "..getCreatureName("Lady Sarevess", 4831), 10004 }, -- 2762
-		{ WHIT.." 4) "..L["Argent Guard Thaelrid"], 10005 },
-		{ WHIT.." 5) "..getCreatureName("Gelihast", 6243), 10006 }, -- 2763
-		{ WHIT.." 6) "..getCreatureName("Lorgus Jett", 12902)..L_PAREN..VARIES..R_PAREN, 10007 }, -- 2764
+		PrevMap = "CF_BlackfathomDeepsEnt",
+		NextMap = "CF_BlackfathomDeepsB",
+		{ BLUE.." B) "..ENTRANCE, 10001 },
+		{ BLUE.." C) "..CONNECTION, 10002 },
+		{ WHIT.." 1) "..getCreatureName("Ghamoo-ra", 4887), 20001 }, -- 2761
+		{ WHIT.." 2) "..getCreatureName("Lady Sarevess", 4831), 20002 }, -- 2762
+		{ WHIT.." 3) "..getCreatureName("Gelihast", 6243), 20003 }, -- 2763
+		{ WHIT.." 4) "..getCreatureName("Lorgus Jett", 12902)..L_PAREN..VARIES..R_PAREN, 20004 }, -- 2764
+
+		--{ WHIT.." 2) "..L["Lorgalis Manuscript"], 10003 },
+		{ GREN.." 1) "..getCreatureName("Argent Guard Thaelrid", 4787), 10003 },
 	},
-	CL_BlackfathomDeepsB = {
+	CF_BlackfathomDeepsB = {
 		ZoneName = { BZ["Blackfathom Deeps"]..ALC["MapB"] },
 		Location = { BZ["Ashenvale"] },
 		DungeonID = 9,
@@ -954,15 +956,16 @@ db.AtlasMaps = {
 		Acronym = L["BFD"],
 		WorldMapID = 48,
 		Module = "Atlas_ClassicWoW",
-		PrevMap = "CL_BlackfathomDeepsA",
-		NextMap = "CL_BlackfathomDeepsC",
-		{ WHIT.." 6) "..getCreatureName("Lorgus Jett", 12902)..L_PAREN..VARIES..R_PAREN, 10007 }, -- 2764
-		{ WHIT.." 7) "..getCreatureName("Baron Aquanis", 12876)..L_PAREN..SUMMON..R_PAREN },
+		PrevMap = "CF_BlackfathomDeepsA",
+		NextMap = "CF_BlackfathomDeepsC",
+		{ BLUE.." C) "..CONNECTION, 10002 },
+		{ WHIT.." 5) "..getCreatureName("Lorgus Jett", 12902)..L_PAREN..VARIES..R_PAREN, 20005 }, -- 2764
+		{ WHIT.." 6) "..getCreatureName("Baron Aquanis", 12876)..L_PAREN..SUMMON..R_PAREN, 20006 },
 		{ WHIT..INDENT..L["Fathom Core"] },
-		{ WHIT.." 8) "..getCreatureName("Twilight Lord Kelris", 4832), 10009 }, -- 2766
-		{ WHIT.."10) "..getCreatureName("Aku'mai", 4829), 10010 }, -- 2767
+		{ WHIT.." 7) "..getCreatureName("Twilight Lord Kelris", 4832), 20007 }, -- 2766
+		{ WHIT.." 9) "..getCreatureName("Aku'mai", 4829), 20009 }, -- 2767
 	},
-	CL_BlackfathomDeepsC = {
+	CF_BlackfathomDeepsC = {
 		ZoneName = { BZ["Blackfathom Deeps"]..ALC["MapC"] },
 		Location = { BZ["Ashenvale"] },
 		DungeonID = 9,
@@ -971,8 +974,8 @@ db.AtlasMaps = {
 		Acronym = L["BFD"],
 		WorldMapID = 48,
 		Module = "Atlas_ClassicWoW",
-		PrevMap = "CL_BlackfathomDeepsB",
-		{ WHIT.." 9) "..getCreatureName("Old Serra'kis", 4830), 10011 }, -- 2765
+		PrevMap = "CF_BlackfathomDeepsB",
+		{ WHIT.." 8) "..getCreatureName("Old Serra'kis", 4830), 20008 }, -- 2765
 	},
 	CL_DireMaulEnt = {
 		ZoneName = { BZ["Dire Maul"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -1527,32 +1530,31 @@ db.AtlasMaps_NPC_DB = {
 		{ "4", 257016, 227, 368 }, -- white
 		{ "5", 255702, 375, 370 }, -- white
 	},
-	CL_BlackfathomDeepsEnt = {
-		{ "A", 10001, 183, 382 },
-		{ "B", 10002, 356, 209 },
-	},
-	CL_BlackfathomDeepsA = {
-		{ "A", 10001, 295, 60 },
-		{ "1", 10002, 208, 313 },
-		{ "2", 10003, 208, 207 },
-		{ "3", 10004, 37, 207 },
-		{ "4", 10005, 106, 387 },
-		{ "5", 10006, 373, 295 },
-		{ "6", 10007, 430, 339 },
-		{ "6", 10007, 473, 356 },
-	},
-	CL_BlackfathomDeepsB = {
-		{ "6", 10007, 55, 190 },
-		{ "6", 10007, 29, 310 },
-		{ "6", 10007, 129, 76 },
-		{ "6", 10007, 88, 58 },
-		{ "7", 10008, 100, 351 },
-		{ "8", 10009, 189, 369 },
-		{ "10", 10010, 447, 393 },
-	},
-	CL_BlackfathomDeepsC = {
-		{ "9", 10011, 440, 241 },
-	},
+    CF_BlackfathomDeepsEnt = {
+        { "A", 10001, 218, 391 }, -- blue
+        { "B", 10002, 381, 163 }, -- blue
+    },
+    CF_BlackfathomDeepsA = {
+        { "B", 10001, 307, 55 }, -- blue
+        { "C", 10002, 428, 381 }, -- blue
+        { "1", 20001, 215, 305 }, -- white
+        { "2", 20002, 42, 196 }, -- white
+        { "3", 20003, 370, 286 }, -- white
+        { "4", 20004, 426, 325 }, -- white
+        { "4", 20004, 466, 344 }, -- white
+        { "1", 10003, 117, 375 }, -- green
+    },
+    CF_BlackfathomDeepsB = {
+        { "C", 10002, 125, 157 }, -- blue
+        { "5", 20005, 80, 328 }, -- white
+        { "6", 20006, 138, 345 }, -- white
+        { "7", 20007, 220, 383 }, -- white
+        { "9", 20009, 467, 407 }, -- white
+    },
+    CF_BlackfathomDeepsC = {
+        { "8", 20008, 380, 310 }, -- white
+    },
+
 	CL_MaraudonEnt = {
 		{ "A", 10001, 91, 280 },
 		{ "B", 10002, 205, 61 },
@@ -1801,7 +1803,7 @@ db.SubZoneData = {
 db.OutdoorZoneToAtlas = {
 	[BZ["Burning Steppes"]]     = "CL_BlackrockMountainEnt",
 	[BZ["Searing Gorge"]]       = "CL_BlackrockMountainEnt",
-	[BZ["Ashenvale"]]           = "CL_BlackfathomDeepsEnt",
+	[BZ["Ashenvale"]]           = "CF_BlackfathomDeepsEnt",
 	[BZ["Feralas"]]             = "CL_DireMaulEnt",
 	[BZ["Dun Morogh"]]          = "CL_GnomereganEnt",
 	[BZ["Desolace"]]            = "CL_MaraudonEnt",
@@ -1831,7 +1833,7 @@ db.OutdoorZoneToAtlas = {
 -- Yes, the following two tables are redundant, but they're both here in case there's ever more than one entrance map for an instance
 -- Entrance maps to instance maps
 db.EntToInstMatches = {
-	["CL_BlackfathomDeepsEnt"]  = { "CL_BlackfathomDeepsA", "CL_BlackfathomDeepsB", "CL_BlackfathomDeepsC" },
+	["CF_BlackfathomDeepsEnt"]  = { "CF_BlackfathomDeepsA", "CF_BlackfathomDeepsB", "CF_BlackfathomDeepsC" },
 	["CL_BlackrockMountainEnt"] = { "CL_BlackrockDepths", "CL_BlackwingLair", "CL_BlackrockSpireLower", "CL_BlackrockSpireUpper", "CF_MoltenCore" },
 	["CL_DireMaulEnt"]          = { "CL_DireMaulEast", "CL_DireMaulNorth", "CL_DireMaulWest" },
 	["CL_GnomereganEnt"]        = { "CF_Gnomeregan" },
@@ -1845,9 +1847,9 @@ db.EntToInstMatches = {
 
 -- Instance maps to entrance maps
 db.InstToEntMatches = {
-	["CL_BlackfathomDeepsA"]   = { "CL_BlackfathomDeepsEnt" },
-	["CL_BlackfathomDeepsB"]   = { "CL_BlackfathomDeepsEnt" },
-	["CL_BlackfathomDeepsC"]   = { "CL_BlackfathomDeepsEnt" },
+	["CF_BlackfathomDeepsA"]   = { "CF_BlackfathomDeepsEnt" },
+	["CF_BlackfathomDeepsB"]   = { "CF_BlackfathomDeepsEnt" },
+	["CF_BlackfathomDeepsC"]   = { "CF_BlackfathomDeepsEnt" },
 	["CL_BlackrockDepths"]     = { "CL_BlackrockMountainEnt" },
 	["CL_BlackwingLair"]       = { "CL_BlackrockMountainEnt" },
 	["CL_BlackrockSpireLower"] = { "CL_BlackrockMountainEnt" },
@@ -1870,9 +1872,9 @@ db.InstToEntMatches = {
 }
 
 db.MapSeries = {
-	["CL_BlackfathomDeepsA"] = { "CL_BlackfathomDeepsA", "CL_BlackfathomDeepsB", "CL_BlackfathomDeepsC" },
-	["CL_BlackfathomDeepsB"] = { "CL_BlackfathomDeepsA", "CL_BlackfathomDeepsB", "CL_BlackfathomDeepsC" },
-	["CL_BlackfathomDeepsC"] = { "CL_BlackfathomDeepsA", "CL_BlackfathomDeepsB", "CL_BlackfathomDeepsC" },
+	["CF_BlackfathomDeepsA"] = { "CF_BlackfathomDeepsA", "CF_BlackfathomDeepsB", "CF_BlackfathomDeepsC" },
+	["CF_BlackfathomDeepsB"] = { "CF_BlackfathomDeepsA", "CF_BlackfathomDeepsB", "CF_BlackfathomDeepsC" },
+	["CF_BlackfathomDeepsC"] = { "CF_BlackfathomDeepsA", "CF_BlackfathomDeepsB", "CF_BlackfathomDeepsC" },
 	["CF_CityofDalaranA"]    = { "CF_CityofDalaranA", "CF_CityofDalaranB" },
 	["CF_CityofDalaranB"]    = { "CF_CityofDalaranA", "CF_CityofDalaranB" },
 	["CF_MaraudonA"]         = { "CF_MaraudonA", "CF_MaraudonB" },
@@ -1885,9 +1887,9 @@ db.SubZoneAssoc = {
 	["CL_DireMaulEast"]      = BZ["Dire Maul"],
 	["CL_DireMaulWest"]      = BZ["Dire Maul"],
 	["CL_DireMaulEnt"]       = BZ["Dire Maul"],
-	["CL_BlackfathomDeepsA"] = BZ["Blackfathom Deeps"],
-	["CL_BlackfathomDeepsB"] = BZ["Blackfathom Deeps"],
-	["CL_BlackfathomDeepsC"] = BZ["Blackfathom Deeps"],
+	["CF_BlackfathomDeepsA"] = BZ["Blackfathom Deeps"],
+	["CF_BlackfathomDeepsB"] = BZ["Blackfathom Deeps"],
+	["CF_BlackfathomDeepsC"] = BZ["Blackfathom Deeps"],
 }
 
 db.DropDownLayouts_Order = {
@@ -1944,10 +1946,10 @@ db.DropDownLayouts = {
 		},
 		[ATLAS_DDL_CONTINENT_KALIMDOR] = {
 			"CF_AlcazPrison",
-			"CL_BlackfathomDeepsA",
-			"CL_BlackfathomDeepsB",
-			"CL_BlackfathomDeepsC",
-			"CL_BlackfathomDeepsEnt",
+			"CF_BlackfathomDeepsA",
+			"CF_BlackfathomDeepsB",
+			"CF_BlackfathomDeepsC",
+			"CF_BlackfathomDeepsEnt",
 			"CL_DireMaulEast",
 			"CL_DireMaulEnt",
 			"CL_DireMaulNorth",
@@ -1969,10 +1971,10 @@ db.DropDownLayouts = {
 	[ATLAS_DDL_EXPANSION] = {
 		[ATLAS_DDL_EXPANSION_OLD] = {
 			"CF_AlcazPrison",
-			"CL_BlackfathomDeepsA",
-			"CL_BlackfathomDeepsB",
-			"CL_BlackfathomDeepsC",
-			"CL_BlackfathomDeepsEnt",
+			"CF_BlackfathomDeepsA",
+			"CF_BlackfathomDeepsB",
+			"CF_BlackfathomDeepsC",
+			"CF_BlackfathomDeepsEnt",
 			"CL_BlackrockMountainEnt",
 			"CL_BlackrockDepths",
 			"CL_BlackwingLair",
@@ -2034,10 +2036,10 @@ db.DropDownLayouts = {
 			"CF_RuinsofLordaeron",
 		},
 		[ATLAS_DDL_LEVEL_20TO40] = {
-			"CL_BlackfathomDeepsA",
-			"CL_BlackfathomDeepsB",
-			"CL_BlackfathomDeepsC",
-			"CL_BlackfathomDeepsEnt",
+			"CF_BlackfathomDeepsA",
+			"CF_BlackfathomDeepsB",
+			"CF_BlackfathomDeepsC",
+			"CF_BlackfathomDeepsEnt",
 			"CF_DrownedCity",
 			"CF_Gnomeregan",
 			"CL_GnomereganEnt",
@@ -2104,10 +2106,10 @@ db.DropDownLayouts = {
 		[ATLAS_DDL_PARTYSIZE_5] = {
 			"CF_AlcazPrison",
 			"CL_BlackrockMountainEnt",
-			"CL_BlackfathomDeepsA",
-			"CL_BlackfathomDeepsB",
-			"CL_BlackfathomDeepsC",
-			"CL_BlackfathomDeepsEnt",
+			"CF_BlackfathomDeepsA",
+			"CF_BlackfathomDeepsB",
+			"CF_BlackfathomDeepsC",
+			"CF_BlackfathomDeepsEnt",
 			"CL_BlackrockDepths",
 			"CL_BlackrockSpireLower",
 			"CL_BlackrockSpireUpper",
@@ -2163,9 +2165,9 @@ db.DropDownLayouts = {
 	[ATLAS_DDL_TYPE] = {
 		[ATLAS_DDL_TYPE_INSTANCE] = {
 			"CF_AlcazPrison",
-			"CL_BlackfathomDeepsA",
-			"CL_BlackfathomDeepsB",
-			"CL_BlackfathomDeepsC",
+			"CF_BlackfathomDeepsA",
+			"CF_BlackfathomDeepsB",
+			"CF_BlackfathomDeepsC",
 			"CL_BlackrockDepths",
 			"CL_BlackwingLair",
 			"CL_BlackrockSpireLower",
@@ -2210,7 +2212,7 @@ db.DropDownLayouts = {
 			"CL_BlackrockMountainEnt",
 			"CL_TheDeadminesEnt",
 			"CL_ScarletMonasteryEnt",
-			"CL_BlackfathomDeepsEnt",
+			"CF_BlackfathomDeepsEnt",
 			"CL_DireMaulEnt",
 			"CL_GnomereganEnt",
 			"CL_MaraudonEnt",

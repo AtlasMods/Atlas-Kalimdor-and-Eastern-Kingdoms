@@ -6,6 +6,10 @@
 
 # Change Log
 
+## v1.55.03 (Dec. 29, 2026)
+- Forever:
+  - Update Blackfathom Deeps map
+
 ## v1.55.02 (Dec. 29, 2026)
 - Forever:
   - Update Wailing Caverns map

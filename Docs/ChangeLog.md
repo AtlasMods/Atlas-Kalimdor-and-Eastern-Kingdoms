@@ -6,13 +6,16 @@
 
 # Change Log
 
-## Unreleased
-
-- The license is now stated consistently as GPL version 2 or any later version (GPL-2.0-or-later)
-- Added the GPLv2 license text as `LICENSE` in the addon root folder
-- Readme: clarified that free distribution is required by Blizzard's add-on policy, not by the license
-- Readme: replaced the links to the old atlasmod.com website and forum, which are no longer in use
-- Readme: updated the GitHub links, as the Atlas repositories have moved to https://github.com/AtlasMods
+## v1.55.02 (Dec. 29, 2026)
+- Forever:
+  - Update Wailing Caverns map
+- License
+  - The license is now stated consistently as GPL version 2 or any later version (GPL-2.0-or-later)
+  - Added the GPLv2 license text as `LICENSE` in the addon root folder
+- Readme:
+  - Clarified that free distribution is required by Blizzard's add-on policy, not by the license
+  - Replaced the links to the old atlasmod.com website and forum, which are no longer in use
+  - Updated the GitHub links, as the Atlas repositories have moved to https://github.com/AtlasMods
 
 ## v1.55.01 (Dec. 19, 2026)
 - Forever:

@@ -1295,17 +1295,17 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		PrevMap = "CF_WailingCavernsEnt",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getCreatureName("Disciple of Naralex", 3678), 10002 },
-		{ WHIT.." 2) "..getCreatureName("Lord Cobrahn", 3669), 10003 }, -- 586
-		{ WHIT.." 3) "..getCreatureName("Lady Anacondra", 3671), 10004 }, -- 585
-		{ WHIT.." 4) "..getCreatureName("Mutanus the Devourer", 3654), 10005 }, -- 592
-		{ WHIT.." 5) "..getCreatureName("Kresh", 3653)..L_PAREN..VARIES..R_PAREN, 10006 }, -- 587
-		{ WHIT.." 6) "..getCreatureName("Lord Pythas", 3670), 10007 }, -- 588
-		{ WHIT.." 7) "..getCreatureName("Skum", 3674), 10008 }, -- 589
-		{ WHIT.." 8) "..getCreatureName("Lord Serpentis", 3673)..L_PAREN..UPPER..R_PAREN, 10009 }, -- 590
-		{ WHIT.." 9) "..getCreatureName("Verdan the Everliving", 5775)..L_PAREN..UPPER..R_PAREN, 10010 }, -- 591
+		{ GREN.." 1) "..getCreatureName("Disciple of Naralex", 3678), 10002 },
+		{ WHIT.." 1) "..getCreatureName("Lord Cobrahn", 3669), 20001 }, -- 586
+		{ WHIT.." 2) "..getCreatureName("Lady Anacondra", 3671)..L_PAREN..VARIES..R_PAREN, 20002 }, -- 585
+		{ WHIT.." 3) "..getCreatureName("Kresh", 3653)..L_PAREN..WANDERS..R_PAREN, 20003 }, -- 587
+		{ WHIT.." 4) "..getCreatureName("Lord Pythas", 3670), 20004 }, -- 588
+		{ WHIT.." 5) "..getCreatureName("Skum", 3674), 20005 }, -- 589
+		{ WHIT.." 6) "..getCreatureName("Lord Serpentis", 3673)..L_PAREN..UPPER..R_PAREN, 20006 }, -- 590
+		{ WHIT.." 7) "..getCreatureName("Verdan the Everliving", 5775)..L_PAREN..UPPER..R_PAREN, 20007 }, -- 591
+		{ WHIT.." 8) "..getCreatureName("Mutanus the Devourer", 3654), 20008 }, -- 592
 		{ WHIT..INDENT..getCreatureName("Naralex", 3679) },
-		{ WHIT.."10) "..getCreatureName("Deviate Faerie Dragon", 5912)..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 10011 },
+		{ WHIT.." 9) "..getCreatureName("Deviate Faerie Dragon", 5912)..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 20009 },
 	},
 	CL_ZulFarrak = {
 		ZoneName = { BZ["Zul'Farrak"] },
@@ -1632,19 +1632,23 @@ db.AtlasMaps_NPC_DB = {
 		{ "2", 10004, 290, 234 }, -- white
 		{ "3", 10005, 274, 304 }, -- white
 	},
-	CF_WailingCaverns = {
-		{ "A", 10001, 229, 286 }, -- blue
-		{ "1", 10002, 227, 257 }, -- white
-		{ "2", 10003, 69, 274 }, -- white
-		{ "3", 10004, 194, 179 }, -- white
-		{ "4", 10005, 161, 127 }, -- white
-		{ "5", 10006, 232, 217 }, -- white
-		{ "6", 10007, 429, 174 }, -- white
-		{ "7", 10008, 466, 346 }, -- white
-		{ "8", 10009, 310, 258 }, -- white
-		{ "9", 10010, 282, 242 }, -- white
-		{ "10", 10011, 317, 213 }, -- white
-	},
+    CF_WailingCaverns = {
+        { "A", 10001, 229, 286 }, -- blue
+        { "1", 10002, 227, 257 }, -- green
+        { "1", 20001, 70, 274 }, -- white
+        { "2", 20002, 229, 235 }, -- white
+        { "2", 20002, 128, 189 }, -- white
+        { "2", 20002, 197, 177 }, -- white
+        { "2", 20002, 148, 226 }, -- white
+        { "3", 20003, 232, 217 }, -- white
+        { "4", 20004, 429, 174 }, -- white
+        { "5", 20005, 466, 346 }, -- white
+        { "6", 20006, 310, 258 }, -- white
+        { "7", 20007, 282, 242 }, -- white
+        { "8", 20008, 161, 127 }, -- white
+        { "9", 20009, 322, 214 }, -- white
+        { "9", 20009, 291, 278 }, -- white
+    },
 }
 
 --[[
